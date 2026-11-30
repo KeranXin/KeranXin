@@ -1,4 +1,4 @@
-![KeranXin 可燃芯的嵌入式车库，白色汽车头像嵌在转速表中](.\images\garage.png)
+![KeranXin 可燃芯的嵌入式车库，白色汽车头像嵌在转速表中](./images/garage.png)
 
 ## 掌上仪表盘 · 1:1 复刻计划
 
